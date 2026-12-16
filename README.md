@@ -2,10 +2,10 @@
 
 **Soccer API** is a REST football data API for developers building live-score apps, match centres, betting tools, fantasy football products and prediction models. One API gives you live scores, fixtures, results, standings, lineups, match events, player and team statistics, shot maps, expected goals (xG), and pre-match and in-play odds from 18 bookmakers, with historical football data going back to the 1930 FIFA World Cup.
 
-- 🌐 Website: **[soccer-api.com](https://soccer-api.com/)**
-- 📘 Documentation: **[SportsAPI365 Football API docs](https://sportsapi365.com/docs/rapid/football)**
-- 🚀 Free plan on RapidAPI: **[Soccer API – Football Live Scores, Stats, Odds & Predictions](https://rapidapi.com/jjrm365-kIFr3Nx_odV/api/soccer-api-football-live-scores-stats-odds-predictions)**
-- 🏟️ All sports from one provider: **[SportsAPI365](https://sportsapi365.com/)**
+- 🚀 **RapidAPI:** [Soccer API – Football Live Scores, Stats, Odds & Predictions](https://rapidapi.com/jjrm365-kIFr3Nx_odV/api/soccer-api-football-live-scores-stats-odds-predictions) – free BASIC plan
+- 🌐 **Website:** [soccer-api.com](https://soccer-api.com/)
+- 🏟️ **SportsAPI365 Football API:** [sportsapi365.com/sports/football](https://sportsapi365.com/sports/football)
+- 📘 **Documentation:** [Football API docs](https://sportsapi365.com/docs/rapid/football)
 
 ---
 
@@ -24,6 +24,7 @@
 - [Use cases](#use-cases)
 - [FAQ](#faq)
 - [Related sports APIs](#related-sports-apis)
+- [Links](#links)
 
 ---
 
@@ -337,6 +338,17 @@ The same provider publishes APIs for 8 sports through [SportsAPI365](https://spo
 - 🎾 [Tennis API](https://github.com/Tennis-API/tennis-api) – ATP, WTA, Challenger and ITF data since 1930 · [tennis-api.com](https://tennis-api.com)
 - 🏏 [Cricket API](https://github.com/Cricket-apis/cricket-api) – live scores, ball-by-ball data and odds · [cricket-api.net](https://cricket-api.net/)
 - 🏀 Basketball · 🏒 Ice hockey · ⚾ Baseball · 🏈 NFL · 🏓 Table tennis – [sportsapi365.com](https://sportsapi365.com/)
+
+---
+
+## Links
+
+| | |
+|---|---|
+| RapidAPI | https://rapidapi.com/jjrm365-kIFr3Nx_odV/api/soccer-api-football-live-scores-stats-odds-predictions |
+| Website | https://soccer-api.com/ |
+| SportsAPI365 Football API | https://sportsapi365.com/sports/football |
+| Documentation | https://sportsapi365.com/docs/rapid/football |
 
 ---
 
